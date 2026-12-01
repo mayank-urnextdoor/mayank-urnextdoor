@@ -13,6 +13,8 @@ I build the plumbing that makes LLMs useful in production. That means servers th
 
 ## Open source
 
+<a href="https://github.com/mayank-urnextdoor/und-agentic-browser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-und-agentic-browser-dark.svg"><img alt="und-agentic-browser: a browser layer for AI agents that is cheap per page and hard to hijack, with an MCP server, library and CLI" src="assets/card-und-agentic-browser-light.svg" width="98.5%"></picture></a>
+
 <a href="https://github.com/mayank-urnextdoor/karya-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-karya-ai-dark.svg"><img alt="karya-ai: AI agents that run customer messaging for Indian small businesses and ask the owner before anything risky" src="assets/card-karya-ai-light.svg" width="98.5%"></picture></a>
 
 <p>
