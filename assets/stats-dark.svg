@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="168" viewBox="0 0 1280 168" role="img" aria-labelledby="t">
+<title id="t">At a glance: 6 open-source AI projects. 1,400+ tests across them (und-agentic-browser 626, karya-ai 510, and 310 across slop-score, bharat-rag and mcp-kit). 20 of 20 prompt-injection test pages labelled by und-agentic-browser. 3 languages bharat-rag understands: Hindi, English and Hinglish.</title>
+<style>
+.n{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:50px;font-weight:600;letter-spacing:-1px}
+.lb{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;font-size:17px;fill:#c9d1d9}
+.sb{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;font-size:15px;fill:#9198a1}
+</style>
+<rect x="0.5" y="0.5" width="1279" height="167" rx="12" fill="#0d1117" stroke="#30363d"/>
+<g>
+
+<text x="66" y="72" class="n" fill="#e6edf3">6</text>
+<text x="68" y="100" class="lb">open-source AI projects</text>
+<g transform="translate(68 112)"><rect x="0.00" y="0" width="36.00" height="5" rx="1.5" fill="#2f81f7"/><rect x="40.00" y="0" width="36.00" height="5" rx="1.5" fill="#f0883e"/><rect x="80.00" y="0" width="36.00" height="5" rx="1.5" fill="#6e7681"/><rect x="120.00" y="0" width="36.00" height="5" rx="1.5" fill="#6e7681"/><rect x="160.00" y="0" width="36.00" height="5" rx="1.5" fill="#6e7681"/><rect x="200.00" y="0" width="36.00" height="5" rx="1.5" fill="#6e7681"/></g>
+<text x="68" y="139" class="sb">all public on GitHub</text>
+</g>
+<g>
+<line x1="340.5" y1="32" x2="340.5" y2="136" stroke="#30363d"/>
+<text x="366" y="72" class="n" fill="#e6edf3">1,400+</text>
+<text x="368" y="100" class="lb">tests across them</text>
+<g transform="translate(368 112)"><rect x="0.00" y="0" width="96.97" height="5" rx="1.5" fill="#2f81f7"/><rect x="99.97" y="0" width="79.00" height="5" rx="1.5" fill="#f0883e"/><rect x="181.98" y="0" width="21.07" height="5" rx="1.5" fill="#6e7681"/><rect x="206.05" y="0" width="13.48" height="5" rx="1.5" fill="#6e7681"/><rect x="222.52" y="0" width="13.48" height="5" rx="1.5" fill="#6e7681"/></g>
+<text x="368" y="139" class="sb">und 626 · karya 510 · others 310</text>
+</g>
+<g>
+<line x1="640.5" y1="32" x2="640.5" y2="136" stroke="#30363d"/>
+<text x="666" y="72" class="n" fill="#2f81f7">20/20</text>
+<text x="668" y="100" class="lb">prompt-injection pages labelled</text>
+<g transform="translate(668 112)"><rect x="0.00" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="11.95" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="23.90" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="35.85" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="47.80" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="59.75" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="71.70" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="83.65" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="95.60" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="107.55" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="119.50" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="131.45" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="143.40" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="155.35" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="167.30" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="179.25" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="191.20" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="203.15" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="215.10" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/><rect x="227.05" y="0" width="8.95" height="5" rx="1.5" fill="#2f81f7"/></g>
+<text x="668" y="139" class="sb">by und-agentic-browser</text>
+</g>
+<g>
+<line x1="940.5" y1="32" x2="940.5" y2="136" stroke="#30363d"/>
+<text x="966" y="72" class="n" fill="#e6edf3">3</text>
+<text x="968" y="100" class="lb">languages bharat-rag understands</text>
+<g transform="translate(968 112)"><rect x="0.00" y="0" width="76.00" height="5" rx="1.5" fill="#6e7681"/><rect x="80.00" y="0" width="76.00" height="5" rx="1.5" fill="#6e7681"/><rect x="160.00" y="0" width="76.00" height="5" rx="1.5" fill="#6e7681"/></g>
+<text x="968" y="139" class="sb">Hindi · English · Hinglish</text>
+</g>
+</svg>

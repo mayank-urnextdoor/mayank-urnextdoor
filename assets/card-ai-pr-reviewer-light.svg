@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="190" viewBox="0 0 600 190" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="612" height="190" viewBox="-12 0 612 190" role="img" aria-labelledby="t">
 <title id="t">ai-pr-reviewer: GitHub Action that reviews pull requests with Claude and posts inline suggestions. v1.0.1, reviews its own PRs. Written in TypeScript.</title>
 <style>
 .chip{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;font-size:12px;text-anchor:middle;dominant-baseline:central;fill:#31363c}

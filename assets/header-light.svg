@@ -1,84 +1,135 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
-<title id="t">Mayank: safe browsers for AI agents, MCP servers and Hindi-first retrieval</title>
-<desc id="d">Builder of Ur Next Door, based in Bangalore. A faint grid of Devanagari and Latin letters, with two cross-script matches highlighted: the Devanagari letter ka linked to K, and ba linked to B.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+<title id="t">Mayank, CTO of Ur Next Door, Bengaluru. Building: safe browsers for AI agents; MCP servers that never hand over the keys; retrieval that understands Hinglish.</title>
+<desc id="d">The three focus lines rotate one at a time. On the right, a faint grid of Devanagari and Latin letters with a lit path that spells MAYANK in Latin letters and मयंक in Devanagari, joined where K meets क.</desc>
 <style>
 .l,.d{text-anchor:middle;dominant-baseline:central;font-size:22px}
-.l{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}
+.l{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
 .d{font-family:'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', 'Kohinoor Devanagari', 'Devanagari Sangam MN', sans-serif}
-.hits{animation:breathe 8s ease-in-out infinite}
-@keyframes breathe{0%,100%{opacity:1}50%{opacity:.55}}
-@media (prefers-reduced-motion: reduce){.hits{animation:none}}
+.st{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;font-size:30px;font-weight:500;fill:#1f2328}
+.s2,.s3,.b2,.b3{opacity:0}
+.s1,.s2,.s3,.b1,.b2,.b3{animation:cycle 9s ease-in-out infinite}
+.s2,.b2{animation-delay:-6s}
+.s3,.b3{animation-delay:-3s}
+@keyframes cycle{0%{opacity:1;transform:translateY(0)}28%{opacity:1;transform:translateY(0)}33%{opacity:0;transform:translateY(-6px)}34%{opacity:0;transform:translateY(6px)}95%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:translateY(0)}}
+.b1,.b2,.b3{animation-name:bar}
+@keyframes bar{0%,28%{opacity:1}33%,95%{opacity:0}100%{opacity:1}}
+.run{stroke-dasharray:10 140;stroke-dashoffset:10;animation:run 6s linear infinite}
+@keyframes run{0%{stroke-dashoffset:10}70%,100%{stroke-dashoffset:-100}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 3s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.7}80%,100%{transform:scale(3.2);opacity:0}}
+@media (prefers-reduced-motion: reduce){
+.s1,.s2,.s3,.b1,.b2,.b3,.ring{animation:none}
+.run{animation:none;opacity:0}
+}
 </style>
 <defs>
-<linearGradient id="fade" x1="740" y1="0" x2="1010" y2="0" gradientUnits="userSpaceOnUse">
+<linearGradient id="fade" x1="740" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
 <stop offset="0" stop-color="#fff" stop-opacity="0"/>
 <stop offset="1" stop-color="#fff" stop-opacity="1"/>
 </linearGradient>
-<mask id="m"><rect x="0" y="0" width="1280" height="320" fill="url(#fade)"/></mask>
+<mask id="m"><rect x="0" y="0" width="1280" height="400" fill="url(#fade)"/></mask>
+<linearGradient id="link" x1="0" y1="150" x2="0" y2="270" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#0969da"/>
+<stop offset="1" stop-color="#bc4c00"/>
+</linearGradient>
+<radialGradient id="gb" cx="1040" cy="120" r="260" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#0969da" stop-opacity="0.07"/>
+<stop offset="1" stop-color="#0969da" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="go" cx="1060" cy="300" r="220" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#bc4c00" stop-opacity="0.07"/>
+<stop offset="1" stop-color="#bc4c00" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="card"><rect x="0.5" y="0.5" width="1279" height="399" rx="12"/></clipPath>
 </defs>
-<rect x="0.5" y="0.5" width="1279" height="319" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
-<g mask="url(#m)" fill="#59636e" fill-opacity="0.34">
-<text x="800" y="78" class="d">ग</text>
-<text x="850" y="78" class="l">A</text>
-<text x="900" y="78" class="d">ख</text>
-<text x="950" y="78" class="l">C</text>
-<text x="1000" y="78" class="d">घ</text>
-<text x="1050" y="78" class="l">D</text>
-<text x="1100" y="78" class="d">च</text>
-<text x="1150" y="78" class="l">E</text>
-<text x="1200" y="78" class="d">छ</text>
-<text x="800" y="124" class="l">F</text>
-<text x="850" y="124" class="d">ज</text>
-<text x="900" y="124" class="l">G</text>
-<text x="950" y="124" class="d">झ</text>
-<text x="1000" y="124" class="l">H</text>
-<text x="1100" y="124" class="l">J</text>
-<text x="1150" y="124" class="d">ट</text>
-<text x="1200" y="124" class="l">L</text>
-<text x="800" y="170" class="d">ठ</text>
-<text x="850" y="170" class="l">M</text>
-<text x="900" y="170" class="d">ड</text>
-<text x="950" y="170" class="l">N</text>
-<text x="1000" y="170" class="d">ढ</text>
-<text x="1050" y="170" class="l">P</text>
-<text x="1100" y="170" class="d">त</text>
-<text x="1200" y="170" class="d">थ</text>
-<text x="800" y="216" class="l">Q</text>
-<text x="850" y="216" class="d">द</text>
-<text x="900" y="216" class="l">R</text>
-<text x="950" y="216" class="d">ध</text>
-<text x="1000" y="216" class="l">S</text>
-<text x="1050" y="216" class="d">न</text>
-<text x="1150" y="216" class="d">प</text>
-<text x="1200" y="216" class="l">T</text>
-<text x="800" y="262" class="d">फ</text>
-<text x="850" y="262" class="l">U</text>
-<text x="900" y="262" class="d">भ</text>
-<text x="950" y="262" class="l">V</text>
-<text x="1050" y="262" class="l">W</text>
-<text x="1100" y="262" class="d">म</text>
-<text x="1150" y="262" class="l">X</text>
-<text x="1200" y="262" class="d">य</text>
+<rect x="0.5" y="0.5" width="1279" height="399" rx="12" fill="#ffffff"/>
+<g clip-path="url(#card)">
+<rect x="700" y="0" width="580" height="400" fill="url(#gb)"/>
+<rect x="700" y="0" width="580" height="400" fill="url(#go)"/>
 </g>
-<g class="hits">
-<g fill="none" stroke="#bc4c00" stroke-width="1.25" stroke-opacity=".7">
-<path d="M1068 124 C1100 124 1100 170 1132 170"/>
-<path d="M1018 262 C1050 262 1050 216 1082 216"/>
+<rect x="0.5" y="0.5" width="1279" height="399" rx="12" fill="none" stroke="#d1d9e0"/>
+<g mask="url(#m)" fill="#59636e" fill-opacity="0.3">
+<text x="796" y="72" class="d">ग</text>
+<text x="848" y="72" class="l">B</text>
+<text x="900" y="72" class="d">ट</text>
+<text x="1056" y="72" class="l">G</text>
+<text x="1108" y="72" class="d">ध</text>
+<text x="1160" y="72" class="l">O</text>
+<text x="1212" y="72" class="d">ल</text>
+<text x="796" y="124" class="l">T</text>
+<text x="848" y="124" class="d">घ</text>
+<text x="900" y="124" class="l">Z</text>
+<text x="952" y="124" class="d">ड</text>
+<text x="1108" y="124" class="l">F</text>
+<text x="1160" y="124" class="d">प</text>
+<text x="1212" y="124" class="l">L</text>
+<text x="796" y="176" class="d">स</text>
+<text x="848" y="176" class="l">S</text>
+<text x="900" y="176" class="d">छ</text>
+<text x="952" y="176" class="l">X</text>
+<text x="1004" y="176" class="d">त</text>
+<text x="1160" y="176" class="l">E</text>
+<text x="1212" y="176" class="d">ब</text>
+<text x="796" y="228" class="l">J</text>
+<text x="848" y="228" class="d">श</text>
+<text x="900" y="228" class="l">R</text>
+<text x="952" y="228" class="d">झ</text>
+<text x="1004" y="228" class="l">W</text>
+<text x="1056" y="228" class="d">द</text>
+<text x="1160" y="228" class="d">र</text>
+<text x="1212" y="228" class="l">D</text>
+<text x="796" y="280" class="d">ख</text>
+<text x="848" y="280" class="l">I</text>
+<text x="900" y="280" class="d">ठ</text>
+<text x="952" y="280" class="l">Q</text>
+<text x="1160" y="280" class="l">V</text>
+<text x="1212" y="280" class="d">न</text>
+<text x="796" y="332" class="l">C</text>
+<text x="848" y="332" class="d">व</text>
+<text x="900" y="332" class="l">H</text>
+<text x="952" y="332" class="d">च</text>
+<text x="1004" y="332" class="l">P</text>
+<text x="1056" y="332" class="d">ढ</text>
+<text x="1108" y="332" class="l">U</text>
+<text x="1160" y="332" class="d">फ</text>
+<text x="1212" y="332" class="l">B</text>
 </g>
-<g fill="#bc4c00" fill-opacity=".1" stroke="#bc4c00" stroke-opacity=".75">
-<rect x="1032" y="106" width="36" height="36" rx="8"/>
-<rect x="1132" y="152" width="36" height="36" rx="8"/>
-<rect x="982" y="244" width="36" height="36" rx="8"/>
-<rect x="1082" y="198" width="36" height="36" rx="8"/>
+<path d="M952 72 L1004 72 L1004 124 L1056 124 L1056 176 L1108 176 L1108 228 L1108 280 L1056 280 L1004 280" fill="none" stroke="url(#link)" stroke-width="1.75" stroke-opacity=".55" stroke-linejoin="round"/>
+<path d="M952 72 L1004 72 L1004 124 L1056 124 L1056 176 L1108 176 L1108 228 L1108 280 L1056 280 L1004 280" pathLength="100" fill="none" stroke="url(#link)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="run"/>
+<circle cx="1108" cy="228" r="5" fill="none" stroke="url(#link)" stroke-width="1.5" class="ring"/>
+<circle cx="1108" cy="228" r="4.5" fill="url(#link)"/>
+<g>
+<rect x="933" y="53" width="38" height="38" rx="9" fill="#ddf4ff" stroke="#0969da" stroke-width="1.25"/>
+<rect x="985" y="53" width="38" height="38" rx="9" fill="#ddf4ff" stroke="#0969da" stroke-width="1.25"/>
+<rect x="985" y="105" width="38" height="38" rx="9" fill="#ddf4ff" stroke="#0969da" stroke-width="1.25"/>
+<rect x="1037" y="105" width="38" height="38" rx="9" fill="#ddf4ff" stroke="#0969da" stroke-width="1.25"/>
+<rect x="1037" y="157" width="38" height="38" rx="9" fill="#ddf4ff" stroke="#0969da" stroke-width="1.25"/>
+<rect x="1089" y="157" width="38" height="38" rx="9" fill="#ddf4ff" stroke="#0969da" stroke-width="1.25"/>
+<rect x="985" y="261" width="38" height="38" rx="9" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.25"/>
+<rect x="1037" y="261" width="38" height="38" rx="9" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.25"/>
+<rect x="1089" y="261" width="38" height="38" rx="9" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.25"/>
+<g fill="#0969da" font-weight="600">
+<text x="952" y="72" class="l">M</text>
+<text x="1004" y="72" class="l">A</text>
+<text x="1004" y="124" class="l">Y</text>
+<text x="1056" y="124" class="l">A</text>
+<text x="1056" y="176" class="l">N</text>
+<text x="1108" y="176" class="l">K</text>
 </g>
 <g fill="#bc4c00">
-<text x="1050" y="124" class="d">क</text>
-<text x="1150" y="170" class="l">K</text>
-<text x="1000" y="262" class="d">ब</text>
-<text x="1100" y="216" class="l">B</text>
+<text x="1004" y="280" class="d">म</text>
+<text x="1056" y="280" class="d">यं</text>
+<text x="1108" y="280" class="d">क</text>
 </g>
 </g>
-<text x="72" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="76" font-weight="600" letter-spacing="-1.5" fill="#1f2328">Mayank</text>
-<text x="74" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#31363c">Safe browsers for AI agents, MCP servers and Hindi-first retrieval.</text>
-<text x="74" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#59636e">Builder of Ur Next Door · Bangalore</text>
+<text x="66" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="104" font-weight="600" letter-spacing="-2.5" fill="#1f2328">Mayank</text>
+<text x="448" y="160" font-family="'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', 'Kohinoor Devanagari', 'Devanagari Sangam MN', sans-serif" font-size="38" fill="#bc4c00">मयंक</text>
+<text x="72" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" fill="#31363c">CTO, Ur Next Door <tspan fill="#59636e">·</tspan> Bengaluru</text>
+<path d="M74 262 L86 272 L74 282" fill="none" stroke="#0969da" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="282" class="st s1">Safe browsers for AI agents</text>
+<text x="112" y="282" class="st s2">MCP servers that never hand over the keys</text>
+<text x="112" y="282" class="st s3">Retrieval that understands Hinglish</text>
+<rect x="72" y="314" width="32" height="4" rx="2" fill="#eff2f5"/><rect x="72" y="314" width="32" height="4" rx="2" fill="#0969da" class="b1"/>
+<rect x="112" y="314" width="32" height="4" rx="2" fill="#eff2f5"/><rect x="112" y="314" width="32" height="4" rx="2" fill="#0969da" class="b2"/>
+<rect x="152" y="314" width="32" height="4" rx="2" fill="#eff2f5"/><rect x="152" y="314" width="32" height="4" rx="2" fill="#0969da" class="b3"/>
 </svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="170" viewBox="0 0 1220 170" role="img" aria-labelledby="t">
+<title id="t">Now building: Ur Next Door, a community platform for Indian neighbourhoods and interest groups. On the side: AI agents, safe to run. Open-source tools for agents that browse the web and serve customers, with a person approving anything risky.</title>
+<style>
+.ring{transform-box:fill-box;transform-origin:center;opacity:.3;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion: reduce){.ring{animation:none;opacity:.3}}
+.label{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;font-size:13px;font-weight:600;letter-spacing:.06em}
+.title{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;font-size:20px;font-weight:600;fill:#1f2328}
+.body{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;font-size:16px;fill:#31363c}
+.meta{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;font-size:14px;fill:#59636e}
+</style>
+<rect x="0.5" y="0.5" width="1219" height="169" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="0.5" y="0.5" width="4" height="169" rx="2" fill="#0969da"/>
+<circle class="ring" cx="34" cy="40" r="6" fill="#0969da"/>
+<circle cx="34" cy="40" r="5" fill="#0969da"/>
+<text x="50" y="44.5" class="label" fill="#0969da">NOW BUILDING</text>
+<text x="28" y="84" class="title">Ur Next Door</text>
+<text x="28" y="116" class="body">A community platform for Indian</text>
+<text x="28" y="140" class="body">neighbourhoods and interest groups.</text>
+<line x1="610.5" y1="28" x2="610.5" y2="142" stroke="#d1d9e0"/>
+<rect x="636" y="35" width="10" height="10" rx="2" fill="none" stroke="#bc4c00" stroke-width="2"/>
+<text x="656" y="44.5" class="label" fill="#bc4c00">ON THE SIDE</text>
+<text x="636" y="84" class="title">AI agents, safe to run</text>
+<text x="636" y="116" class="body">Open-source tools for agents that browse the web and</text>
+<text x="636" y="140" class="body">serve customers, with a person approving anything risky.</text>
+</svg>
