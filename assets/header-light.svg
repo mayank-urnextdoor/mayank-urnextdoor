@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
-<title id="t">Mayank: AI agents, MCP servers and Hindi-first retrieval</title>
+<title id="t">Mayank: safe browsers for AI agents, MCP servers and Hindi-first retrieval</title>
 <desc id="d">Builder of Ur Next Door, based in Bangalore. A faint grid of Devanagari and Latin letters, with two cross-script matches highlighted: the Devanagari letter ka linked to K, and ba linked to B.</desc>
 <style>
 .l,.d{text-anchor:middle;dominant-baseline:central;font-size:22px}
@@ -79,6 +79,6 @@
 </g>
 </g>
 <text x="72" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="76" font-weight="600" letter-spacing="-1.5" fill="#1f2328">Mayank</text>
-<text x="74" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" fill="#31363c">AI agents, MCP servers and Hindi-first retrieval.</text>
+<text x="74" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#31363c">Safe browsers for AI agents, MCP servers and Hindi-first retrieval.</text>
 <text x="74" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#59636e">Builder of Ur Next Door · Bangalore</text>
 </svg>
