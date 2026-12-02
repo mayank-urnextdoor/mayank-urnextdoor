@@ -27,10 +27,10 @@ I build open-source infrastructure that has to hold up in production: a design s
   </picture></a>
 </p>
 
-## Just shipped: UND UI v0.1.0
+## Just shipped: UND UI v0.2.0
 
 <p>
-  <a href="https://github.com/mayank-urnextdoor/und-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-und-ui-dark.svg"><img alt="UND UI: one design system for web and native apps, from one set of design tokens. 41 web components, React, Vue, Angular, Svelte and Solid wrappers, a no-JS CSS layer, Flutter, SwiftUI, Compose and React Native packages, six themes, WCAG 2.2 AA contrast checked in CI, Indic scripts first-class. v0.1.0, 12 packages on npm." src="assets/card-und-ui-light.svg" width="100%"></picture></a>
+  <a href="https://github.com/mayank-urnextdoor/und-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-und-ui-dark.svg"><img alt="UND UI: one design system for web and native apps, from one set of design tokens. 118 web components, loaded only where a page uses them, React, Vue, Angular, Svelte and Solid wrappers, a no-JS CSS layer, Flutter, SwiftUI, Compose and React Native packages, six themes, WCAG 2.2 AA contrast checked in CI, Indic scripts first-class. v0.2.0, 12 packages on npm." src="assets/card-und-ui-light.svg" width="100%"></picture></a>
 </p>
 
 <p>
@@ -40,21 +40,22 @@ I build open-source infrastructure that has to hold up in production: a design s
   <a href="https://github.com/mayank-urnextdoor/und-ui/blob/main/LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-blue"></a>
 </p>
 
-Most UI libraries pick one platform and one framework. [UND UI](https://github.com/mayank-urnextdoor/und-ui) starts from a shared contract, design tokens plus a YAML spec per component, and builds every platform from it. Released on 2 December 2026.
+Most UI libraries pick one platform and one framework. [UND UI](https://github.com/mayank-urnextdoor/und-ui) starts from a shared contract, design tokens plus a YAML spec per component, and builds every platform from it. v0.2.0, released on 2 December 2026, grows the web set from 41 to 118 components and lets a page load only the components it uses.
 
-- **41 web components** (Lit 3) that work in any framework or none, with React, Vue, Angular, Svelte and Solid wrappers generated from one manifest, so they cannot drift apart.
+- **118 web components** (Lit 3) that work in any framework or none, with React, Vue, Angular, Svelte and Solid wrappers generated from one manifest, so they cannot drift apart. New in v0.2.0: layout primitives, content and typography, more inputs, overlays including a command palette, date and time (a calendar that reads and writes dd/mm/yyyy for `en-IN` and shows Hindi month names for `hi-IN`), navigation, data (tokenizer, multi-select, table row selection and column resize) and an AI chat kit whose Markdown renderer builds DOM nodes, never HTML strings.
+- **Load only what you use:** a CDN autoloader under 2 kB gzip loads only the `<und-*>` tags on the page, every framework wrapper has per-component imports (`@und-ui/react/button`), and CSS and tokens come one file per component and per theme. CI bundles a one-component app for each wrapper and fails if it pulls in any other element ([how it works](https://github.com/mayank-urnextdoor/und-ui/blob/main/docs/performance.md)).
 - **A no-JavaScript route** for PHP, Django, Rails and static sites (`@und-ui/css`), a Tailwind v4 preset and email-safe snippets.
 - **One token source** in DTCG format, six themes, exported to CSS, Swift, Kotlin, Dart and React Native. Native packages for Flutter, SwiftUI, Jetpack Compose and React Native are real widgets, not web views (previews for now).
 - **Checked, not claimed:** every documented colour pair in all 22 theme, mode and contrast combinations passes WCAG 2.2 AA in CI; axe and keyboard tests run in Chromium, Firefox and WebKit; a strict CSP with Trusted Types is tested in all three; the shared runtime has a 10.65 kB gzip budget.
 - **Indic scripts are first-class:** self-hosted Noto fonts for nine Indic scripts, with line height and letter spacing set from the `lang` attribute.
 
-Ships as 12 packages on [npm under `@und-ui`](https://www.npmjs.com/org/und-ui), from jsDelivr, through SwiftPM and JitPack, and as a [GitHub release](https://github.com/mayank-urnextdoor/und-ui/releases/tag/npm-v0.1.0). It is an early 0.x release: APIs may still change, and there has been no manual screen reader pass yet.
+Ships as 12 packages on [npm under `@und-ui`](https://www.npmjs.com/org/und-ui), from jsDelivr, through SwiftPM and JitPack, and as [GitHub releases](https://github.com/mayank-urnextdoor/und-ui/releases). It is an early 0.x release: APIs may still change, and there has been no manual screen reader pass yet.
 
 ## Projects at a glance
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| [**und-ui**](https://github.com/mayank-urnextdoor/und-ui) | One design system for web and native apps from one set of tokens | [v0.1.0](https://github.com/mayank-urnextdoor/und-ui/releases/tag/npm-v0.1.0), on npm, early 0.x |
+| [**und-ui**](https://github.com/mayank-urnextdoor/und-ui) | One design system for web and native apps from one set of tokens | [v0.2.0](https://github.com/mayank-urnextdoor/und-ui/releases), on npm, early 0.x |
 | [**und-agentic-browser**](https://github.com/mayank-urnextdoor/und-agentic-browser) | Browser layer for AI agents: cheapest engine per page, safety rules enforced outside the model | [v0.1.0](https://github.com/mayank-urnextdoor/und-agentic-browser/releases/tag/v0.1.0), early, release package (not on npm yet) |
 | [**karya-ai**](https://github.com/mayank-urnextdoor/karya-ai) | AI agents for Indian small-business customer messages that ask the owner before anything risky | [v0.1.0](https://github.com/mayank-urnextdoor/karya-ai/releases/tag/v0.1.0), alpha; live connectors tested against mocks only |
 | [**ai-pr-reviewer**](https://github.com/mayank-urnextdoor/ai-pr-reviewer) | GitHub Action that reviews pull requests with Claude and posts inline suggested fixes | [v1.0.1](https://github.com/mayank-urnextdoor/ai-pr-reviewer/releases/tag/v1.0.1), use as `@v1` |

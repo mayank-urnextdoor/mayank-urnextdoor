@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1220" height="200" viewBox="0 0 1220 200" role="img" aria-labelledby="t">
-<title id="t">UND UI (flagship, v0.1.0, 12 packages on npm): an open-source MIT design system for web and native apps from one set of design tokens. 41 web components that work in any framework or none, generated React, Vue, Angular, Svelte and Solid wrappers, a CSS layer for pages without JavaScript, and native Flutter, SwiftUI, Jetpack Compose and React Native previews. Six themes. WCAG 2.2 AA contrast checked in CI; Indic scripts are first-class. Written in TypeScript.</title>
+<title id="t">UND UI (flagship, v0.2.0, 12 packages on npm): an open-source MIT design system for web and native apps from one set of design tokens. 118 web components that work in any framework or none, loaded only where a page uses them, generated React, Vue, Angular, Svelte and Solid wrappers, a CSS layer for pages without JavaScript, and native Flutter, SwiftUI, Jetpack Compose and React Native previews. Six themes. WCAG 2.2 AA contrast checked in CI; Indic scripts are first-class. Written in TypeScript.</title>
 <style>
 .chip{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;font-size:12px;text-anchor:middle;dominant-baseline:central;fill:#c9d1d9}
 </style>
 <rect x="0.5" y="0.5" width="1219" height="199" rx="12" fill="#0d1117" stroke="#30363d"/>
 <rect x="0.5" y="0.5" width="4" height="199" rx="2" fill="#2f81f7"/>
 <text x="28" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="600" fill="#e6edf3">UND UI</text>
-<text x="122" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#2f81f7">flagship · v0.1.0 · 12 packages on npm</text>
+<text x="122" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#2f81f7">flagship · v0.2.0 · 12 packages on npm</text>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">
 <text x="28" y="88">One design system for web and native apps, from one set of design tokens:</text>
 <text x="28" y="111">web components for any framework or none, plus native Flutter, SwiftUI, Compose and React Native.</text>
@@ -18,18 +18,18 @@
 <circle cx="1148" cy="86" r="8" fill="#05070f" stroke="#504bf2" stroke-width="1.5"><title>Raat</title></circle>
 <circle cx="1172" cy="86" r="8" fill="#252526" stroke="#30363d" stroke-width="1.5"><title>Sutra</title></circle>
 <text x="1112" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">6 themes</text>
-<rect x="28.5" y="146.5" width="149" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
-<text x="103.0" y="160" class="chip">41 web components</text>
-<rect x="185.5" y="146.5" width="244" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
-<text x="307.5" y="160" class="chip">React/Vue/Angular/Svelte/Solid</text>
-<rect x="437.5" y="146.5" width="135" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
-<text x="505.0" y="160" class="chip">no-JS CSS layer</text>
-<rect x="580.5" y="146.5" width="215" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
-<text x="688.0" y="160" class="chip">Flutter/SwiftUI/Compose/RN</text>
-<rect x="803.5" y="146.5" width="215" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
-<text x="911.0" y="160" class="chip">WCAG 2.2 AA contrast in CI</text>
-<rect x="1026.5" y="146.5" width="120" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
-<text x="1086.5" y="160" class="chip">Indic scripts</text>
+<rect x="28.5" y="146.5" width="158" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
+<text x="107.5" y="160" class="chip">118 web components</text>
+<rect x="194.5" y="146.5" width="244" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
+<text x="316.5" y="160" class="chip">React/Vue/Angular/Svelte/Solid</text>
+<rect x="446.5" y="146.5" width="135" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
+<text x="514.0" y="160" class="chip">no-JS CSS layer</text>
+<rect x="589.5" y="146.5" width="215" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
+<text x="697.0" y="160" class="chip">Flutter/SwiftUI/Compose/RN</text>
+<rect x="812.5" y="146.5" width="215" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
+<text x="920.0" y="160" class="chip">WCAG 2.2 AA contrast in CI</text>
+<rect x="1035.5" y="146.5" width="120" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
+<text x="1095.5" y="160" class="chip">Indic scripts</text>
 <circle cx="1088" cy="46.5" r="6" fill="#3178c6"/>
 <text x="1100" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">TypeScript</text>
 </svg>
