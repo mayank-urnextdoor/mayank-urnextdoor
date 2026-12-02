@@ -16,7 +16,7 @@ I build open-source infrastructure that has to hold up in production: a design s
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img alt="At a glance: 7 open-source projects, all public on GitHub; 1,400+ tests in the six AI tools (und-agentic-browser 626, karya-ai 510, 310 across slop-score, bharat-rag and mcp-kit); 20 of 20 prompt-injection test pages labelled by und-agentic-browser; 3 languages bharat-rag understands: Hindi, English and Hinglish." src="assets/stats-light.svg" width="100%">
+    <img alt="At a glance: 7 open-source projects, all public on GitHub; 1,400+ tests in five AI tools (und-agentic-browser 626, karya-ai 510, 310 across slop-score, bharat-rag and mcp-kit); 20 of 20 prompt-injection test pages labelled by und-agentic-browser; 3 languages bharat-rag understands: Hindi, English and Hinglish." src="assets/stats-light.svg" width="100%">
   </picture>
 </p>
 
