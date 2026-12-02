@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Mayank / मयंक, CTO, Ur Next Door · Bengaluru. Rotating lines: safe browsers for AI agents; MCP servers that never hand over the keys; retrieval that understands Hinglish." src="assets/header-light.svg" width="100%">
+    <img alt="Mayank / मयंक, CTO, Ur Next Door · Bengaluru. Rotating lines: one UI library for web and native apps; safe browsers for AI agents; MCP servers that never hand over the keys; retrieval that understands Hinglish." src="assets/header-light.svg" width="100%">
   </picture>
 </p>
 
@@ -11,21 +11,63 @@
   <a href="https://x.com/MayankQnAPe"><img alt="X: @MayankQnAPe" src="https://img.shields.io/badge/@MayankQnAPe-24292f?style=for-the-badge&logo=x&logoColor=white"></a>
 </p>
 
-I build the plumbing that makes LLMs useful in production: browsers that let agents read the web without being hijacked by it, MCP servers that hand agents tools without handing them the keys, and retrieval that understands how India actually types, Hinglish included.
+I build open-source infrastructure that has to hold up in production: a design system that gives web and native apps the same components from one set of tokens, browsers that let agents read the web without being hijacked by it, MCP servers that hand agents tools without handing them the keys, and retrieval that understands how India actually types, Hinglish included.
 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img alt="At a glance: 6 open-source AI projects; 1,400+ tests across them (und-agentic-browser 626, karya-ai 510, 310 across the other three); 20 of 20 prompt-injection test pages labelled by und-agentic-browser; 3 languages bharat-rag understands: Hindi, English and Hinglish." src="assets/stats-light.svg" width="100%">
+    <img alt="At a glance: 7 open-source projects, all public on GitHub; 1,400+ tests in the six AI tools (und-agentic-browser 626, karya-ai 510, 310 across slop-score, bharat-rag and mcp-kit); 20 of 20 prompt-injection test pages labelled by und-agentic-browser; 3 languages bharat-rag understands: Hindi, English and Hinglish." src="assets/stats-light.svg" width="100%">
   </picture>
 </p>
 
 <p>
   <a href="https://urnextdoor.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-    <img alt="Now building: Ur Next Door, a community platform for Indian neighbourhoods and interest groups. On the side: open-source tools for AI agents that browse the web and serve customers, with a person approving anything risky." src="assets/now-light.svg" width="100%">
+    <img alt="Now building: Ur Next Door, a community platform for Indian neighbourhoods and interest groups. On the side, in the open: UND UI, one design system for web and native apps, and tools for AI agents that ask a person before anything risky." src="assets/now-light.svg" width="100%">
   </picture></a>
 </p>
+
+## Just shipped: UND UI v0.1.0
+
+<p>
+  <a href="https://github.com/mayank-urnextdoor/und-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-und-ui-dark.svg"><img alt="UND UI: one design system for web and native apps, from one set of design tokens. 41 web components, React, Vue, Angular, Svelte and Solid wrappers, a no-JS CSS layer, Flutter, SwiftUI, Compose and React Native packages, six themes, WCAG 2.2 AA contrast checked in CI, Indic scripts first-class. v0.1.0, 12 packages on npm." src="assets/card-und-ui-light.svg" width="100%"></picture></a>
+</p>
+
+<p>
+  <a href="https://github.com/mayank-urnextdoor/und-ui/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/mayank-urnextdoor/und-ui/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://www.npmjs.com/package/@und-ui/core"><img alt="npm @und-ui/core" src="https://img.shields.io/npm/v/@und-ui/core?label=%40und-ui%2Fcore"></a>
+  <a href="https://www.npmjs.com/org/und-ui"><img alt="12 packages on npm under @und-ui" src="https://img.shields.io/badge/npm-12%20packages-cb3837"></a>
+  <a href="https://github.com/mayank-urnextdoor/und-ui/blob/main/LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-blue"></a>
+</p>
+
+Most UI libraries pick one platform and one framework. [UND UI](https://github.com/mayank-urnextdoor/und-ui) starts from a shared contract, design tokens plus a YAML spec per component, and builds every platform from it. Released on 2 December 2026.
+
+- **41 web components** (Lit 3) that work in any framework or none, with React, Vue, Angular, Svelte and Solid wrappers generated from one manifest, so they cannot drift apart.
+- **A no-JavaScript route** for PHP, Django, Rails and static sites (`@und-ui/css`), a Tailwind v4 preset and email-safe snippets.
+- **One token source** in DTCG format, six themes, exported to CSS, Swift, Kotlin, Dart and React Native. Native packages for Flutter, SwiftUI, Jetpack Compose and React Native are real widgets, not web views (previews for now).
+- **Checked, not claimed:** every documented colour pair in all 22 theme, mode and contrast combinations passes WCAG 2.2 AA in CI; axe and keyboard tests run in Chromium, Firefox and WebKit; a strict CSP with Trusted Types is tested in all three; the shared runtime has a 10.65 kB gzip budget.
+- **Indic scripts are first-class:** self-hosted Noto fonts for nine Indic scripts, with line height and letter spacing set from the `lang` attribute.
+
+Ships as 12 packages on [npm under `@und-ui`](https://www.npmjs.com/org/und-ui), from jsDelivr, through SwiftPM and JitPack, and as a [GitHub release](https://github.com/mayank-urnextdoor/und-ui/releases/tag/npm-v0.1.0). It is an early 0.x release: APIs may still change, and there has been no manual screen reader pass yet.
+
+## Projects at a glance
+
+| Project | What it does | Status |
+| --- | --- | --- |
+| [**und-ui**](https://github.com/mayank-urnextdoor/und-ui) | One design system for web and native apps from one set of tokens | [v0.1.0](https://github.com/mayank-urnextdoor/und-ui/releases/tag/npm-v0.1.0), on npm, early 0.x |
+| [**und-agentic-browser**](https://github.com/mayank-urnextdoor/und-agentic-browser) | Browser layer for AI agents: cheapest engine per page, safety rules enforced outside the model | [v0.1.0](https://github.com/mayank-urnextdoor/und-agentic-browser/releases/tag/v0.1.0), early, release package (not on npm yet) |
+| [**karya-ai**](https://github.com/mayank-urnextdoor/karya-ai) | AI agents for Indian small-business customer messages that ask the owner before anything risky | [v0.1.0](https://github.com/mayank-urnextdoor/karya-ai/releases/tag/v0.1.0), alpha; live connectors tested against mocks only |
+| [**ai-pr-reviewer**](https://github.com/mayank-urnextdoor/ai-pr-reviewer) | GitHub Action that reviews pull requests with Claude and posts inline suggested fixes | [v1.0.1](https://github.com/mayank-urnextdoor/ai-pr-reviewer/releases/tag/v1.0.1), use as `@v1` |
+| [**slop-score**](https://github.com/mayank-urnextdoor/slop-score) | Explainable, offline linter for AI-sounding prose: library, CLI, pre-commit hook and CI check | [v0.1.0](https://github.com/mayank-urnextdoor/slop-score/releases/tag/v0.1.0) |
+| [**mcp-kit**](https://github.com/mayank-urnextdoor/mcp-kit) | TypeScript starter kit for MCP servers: scoped tokens, rate limits, typed tools, audit logs | No release yet; clone and build |
+| [**bharat-rag**](https://github.com/mayank-urnextdoor/bharat-rag) | Q&A with citations over Indian public documents, asked in Hindi, English or Hinglish | No release yet; runs from source |
+
+## What I build
+
+- **Agent infrastructure.** Tools that let AI agents browse, call APIs and talk to customers, with the safety rules in code instead of in the prompt.
+- **Open-source AI tooling.** Small, readable projects that run offline in tests and are honest about their limits.
+- **Design systems.** One contract for every platform a product ships on, from server-rendered PHP to SwiftUI.
+- **Indian languages first.** Devanagari, Hinglish and Indian scripts are a starting requirement, not an edge case.
 
 ## Open source
 
@@ -81,6 +123,16 @@ An agent asks und-agentic-browser to type a password. It refuses until the user 
 
 ## Try one in a minute
 
+Put UND UI on any HTML page, no install or build step:
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@und-ui/tokens@0.1.0/dist/css/tokens.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@und-ui/css@0.1.0/dist/und.css" />
+<script type="module" src="https://cdn.jsdelivr.net/npm/@und-ui/core@0.1.0/dist/all.js/+esm"></script>
+
+<und-button variant="solid" tone="primary">Hello</und-button>
+```
+
 Score a Markdown file for AI-sounding phrases:
 
 ```bash
@@ -106,14 +158,14 @@ npx -y https://github.com/mayank-urnextdoor/und-agentic-browser/releases/downloa
 Small beats clever. mcp-kit's core is under 1,000 lines, and you can read it in one sitting.
 
 <p>
-  <img alt="TypeScript, Python, Node.js, PHP, MySQL, FastAPI, Docker, Linux, GitHub Actions" src="https://skillicons.dev/icons?i=ts,py,nodejs,php,mysql,fastapi,docker,linux,githubactions&perline=9" height="40">
+  <img alt="TypeScript, Python, Node.js, React, Vue, Angular, Svelte, Tailwind CSS, Flutter, Swift, Kotlin, PHP, MySQL, FastAPI, Docker, Linux, GitHub Actions" src="https://skillicons.dev/icons?i=ts,py,nodejs,react,vue,angular,svelte,tailwind,flutter,swift,kotlin,php,mysql,fastapi,docker,linux,githubactions&perline=9" height="88">
 </p>
 
-Day to day: the stack above, plus the Claude API and Model Context Protocol on the AI side.
+Day to day: the stack above, plus Lit web components and Jetpack Compose on the UI side, and the Claude API and Model Context Protocol on the AI side.
 
 ## Get in touch
 
-If you work on agent safety, MCP servers or Indian-language NLP, I'd like to compare notes or collaborate. Open an issue on any repo above, or message me on [LinkedIn](https://www.linkedin.com/in/mayank-urnextdoor) or [X](https://x.com/MayankQnAPe).
+If you work on agent safety, MCP servers, design systems or Indian-language NLP, I'd like to compare notes or collaborate. Open an issue on any repo above, or message me on [LinkedIn](https://www.linkedin.com/in/mayank-urnextdoor) or [X](https://x.com/MayankQnAPe).
 
 <p>
   <picture>

@@ -1,24 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
-<title id="t">Mayank, CTO of Ur Next Door, Bengaluru. Building: safe browsers for AI agents; MCP servers that never hand over the keys; retrieval that understands Hinglish.</title>
-<desc id="d">The three focus lines rotate one at a time. On the right, a faint grid of Devanagari and Latin letters with a lit path that spells MAYANK in Latin letters and मयंक in Devanagari, joined where K meets क.</desc>
+<title id="t">Mayank, CTO of Ur Next Door, Bengaluru. Building: one UI library for web and native apps; safe browsers for AI agents; MCP servers that never hand over the keys; retrieval that understands Hinglish.</title>
+<desc id="d">The four focus lines rotate one at a time. On the right, a faint grid of Devanagari and Latin letters with a lit path that spells MAYANK in Latin letters and मयंक in Devanagari, joined where K meets क.</desc>
 <style>
 .l,.d{text-anchor:middle;dominant-baseline:central;font-size:22px}
 .l{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
 .d{font-family:'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', 'Kohinoor Devanagari', 'Devanagari Sangam MN', sans-serif}
 .st{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;font-size:30px;font-weight:500;fill:#e6edf3}
-.s2,.s3,.b2,.b3{opacity:0}
-.s1,.s2,.s3,.b1,.b2,.b3{animation:cycle 9s ease-in-out infinite}
-.s2,.b2{animation-delay:-6s}
-.s3,.b3{animation-delay:-3s}
-@keyframes cycle{0%{opacity:1;transform:translateY(0)}28%{opacity:1;transform:translateY(0)}33%{opacity:0;transform:translateY(-6px)}34%{opacity:0;transform:translateY(6px)}95%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:translateY(0)}}
-.b1,.b2,.b3{animation-name:bar}
-@keyframes bar{0%,28%{opacity:1}33%,95%{opacity:0}100%{opacity:1}}
+.s2,.s3,.s4,.b2,.b3,.b4{opacity:0}
+.s1,.s2,.s3,.s4,.b1,.b2,.b3,.b4{animation:cycle 12s ease-in-out infinite}
+.s2,.b2{animation-delay:-9s}
+.s3,.b3{animation-delay:-6s}
+.s4,.b4{animation-delay:-3s}
+@keyframes cycle{0%{opacity:1;transform:translateY(0)}21%{opacity:1;transform:translateY(0)}25%{opacity:0;transform:translateY(-6px)}26%{opacity:0;transform:translateY(6px)}96%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:translateY(0)}}
+.b1,.b2,.b3,.b4{animation-name:bar}
+@keyframes bar{0%,21%{opacity:1}25%,96%{opacity:0}100%{opacity:1}}
 .run{stroke-dasharray:10 140;stroke-dashoffset:10;animation:run 6s linear infinite}
 @keyframes run{0%{stroke-dashoffset:10}70%,100%{stroke-dashoffset:-100}}
 .ring{transform-box:fill-box;transform-origin:center;animation:ring 3s ease-out infinite}
 @keyframes ring{0%{transform:scale(1);opacity:.7}80%,100%{transform:scale(3.2);opacity:0}}
 @media (prefers-reduced-motion: reduce){
-.s1,.s2,.s3,.b1,.b2,.b3,.ring{animation:none}
+.s1,.s2,.s3,.s4,.b1,.b2,.b3,.b4,.ring{animation:none}
 .run{animation:none;opacity:0}
 }
 </style>
@@ -126,10 +127,12 @@
 <text x="448" y="160" font-family="'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', 'Kohinoor Devanagari', 'Devanagari Sangam MN', sans-serif" font-size="38" fill="#f0883e">मयंक</text>
 <text x="72" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" fill="#c9d1d9">CTO, Ur Next Door <tspan fill="#9198a1">·</tspan> Bengaluru</text>
 <path d="M74 262 L86 272 L74 282" fill="none" stroke="#2f81f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="112" y="282" class="st s1">Safe browsers for AI agents</text>
-<text x="112" y="282" class="st s2">MCP servers that never hand over the keys</text>
-<text x="112" y="282" class="st s3">Retrieval that understands Hinglish</text>
+<text x="112" y="282" class="st s1">One UI library for web and native apps</text>
+<text x="112" y="282" class="st s2">Safe browsers for AI agents</text>
+<text x="112" y="282" class="st s3">MCP servers that never hand over the keys</text>
+<text x="112" y="282" class="st s4">Retrieval that understands Hinglish</text>
 <rect x="72" y="314" width="32" height="4" rx="2" fill="#21262d"/><rect x="72" y="314" width="32" height="4" rx="2" fill="#2f81f7" class="b1"/>
 <rect x="112" y="314" width="32" height="4" rx="2" fill="#21262d"/><rect x="112" y="314" width="32" height="4" rx="2" fill="#2f81f7" class="b2"/>
 <rect x="152" y="314" width="32" height="4" rx="2" fill="#21262d"/><rect x="152" y="314" width="32" height="4" rx="2" fill="#2f81f7" class="b3"/>
+<rect x="192" y="314" width="32" height="4" rx="2" fill="#21262d"/><rect x="192" y="314" width="32" height="4" rx="2" fill="#2f81f7" class="b4"/>
 </svg>

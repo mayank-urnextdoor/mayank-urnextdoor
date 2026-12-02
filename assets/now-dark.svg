@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1220" height="170" viewBox="0 0 1220 170" role="img" aria-labelledby="t">
-<title id="t">Now building: Ur Next Door, a community platform for Indian neighbourhoods and interest groups. On the side: AI agents, safe to run. Open-source tools for agents that browse the web and serve customers, with a person approving anything risky.</title>
+<title id="t">Now building: Ur Next Door, a community platform for Indian neighbourhoods and interest groups. On the side, in the open: UND UI, one design system for web and native apps; and tools for AI agents that browse the web and serve customers, with a person approving anything risky.</title>
 <style>
 .ring{transform-box:fill-box;transform-origin:center;opacity:.3;animation:pulse 2.4s ease-out infinite}
 @keyframes pulse{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(2.6);opacity:0}}
@@ -20,7 +20,7 @@
 <line x1="610.5" y1="28" x2="610.5" y2="142" stroke="#30363d"/>
 <rect x="636" y="35" width="10" height="10" rx="2" fill="none" stroke="#f0883e" stroke-width="2"/>
 <text x="656" y="44.5" class="label" fill="#f0883e">ON THE SIDE</text>
-<text x="636" y="84" class="title">AI agents, safe to run</text>
-<text x="636" y="116" class="body">Open-source tools for agents that browse the web and</text>
-<text x="636" y="140" class="body">serve customers, with a person approving anything risky.</text>
+<text x="636" y="84" class="title">UND UI and safe AI agents</text>
+<text x="636" y="116" class="body">One design system for web and native apps, and tools for</text>
+<text x="636" y="140" class="body">agents that ask a person before anything risky.</text>
 </svg>
