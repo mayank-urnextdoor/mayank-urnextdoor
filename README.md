@@ -171,6 +171,6 @@ If you work on agent safety, MCP servers, design systems or Indian-language NLP,
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayank-urnextdoor/mayank-urnextdoor/output/github-snake-dark.svg">
-    <img alt="A snake eating the mayank-urnextdoor contribution graph, regenerated daily" src="https://raw.githubusercontent.com/mayank-urnextdoor/mayank-urnextdoor/output/github-snake.svg" width="100%">
+    <img alt="A snake eating the mayank-urnextdoor contribution graph" src="https://raw.githubusercontent.com/mayank-urnextdoor/mayank-urnextdoor/output/github-snake.svg" width="100%">
   </picture>
 </p>
