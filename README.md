@@ -43,13 +43,13 @@ I build open-source infrastructure that has to hold up in production: a design s
 Most UI libraries pick one platform and one framework. [UND UI](https://github.com/mayank-urnextdoor/und-ui) starts from a shared contract, design tokens plus a YAML spec per component, and builds every platform from it. v0.2.0, released on 2 December 2026, grows the web set from 41 to 118 components and lets a page load only the components it uses.
 
 - **118 web components** (Lit 3) that work in any framework or none, with React, Vue, Angular, Svelte and Solid wrappers generated from one manifest, so they cannot drift apart. New in v0.2.0: layout primitives, content and typography, more inputs, overlays including a command palette, date and time (a calendar that reads and writes dd/mm/yyyy for `en-IN` and shows Hindi month names for `hi-IN`), navigation, data (tokenizer, multi-select, table row selection and column resize) and an AI chat kit whose Markdown renderer builds DOM nodes, never HTML strings.
-- **Load only what you use:** a CDN autoloader under 2 kB gzip loads only the `<und-*>` tags on the page, every framework wrapper has per-component imports (`@und-ui/react/button`), and CSS and tokens come one file per component and per theme. CI bundles a one-component app for each wrapper and fails if it pulls in any other element ([how it works](https://github.com/mayank-urnextdoor/und-ui/blob/main/docs/performance.md)).
+- **Load only what you use:** a CDN autoloader under 2 kB gzip loads only the `<und-*>` tags on the page, the React, Vue and Angular wrappers have per-component imports (`@und-ui/react/button`), and CSS and tokens come one file per component and per theme. CI bundles a one-component app for each wrapper and fails if it pulls in any other element ([how it works](https://github.com/mayank-urnextdoor/und-ui/blob/main/docs/performance.md)).
 - **A no-JavaScript route** for PHP, Django, Rails and static sites (`@und-ui/css`), a Tailwind v4 preset and email-safe snippets.
 - **One token source** in DTCG format, six themes, exported to CSS, Swift, Kotlin, Dart and React Native. Native packages for Flutter, SwiftUI, Jetpack Compose and React Native are real widgets, not web views (previews for now).
 - **Checked, not claimed:** every documented colour pair in all 22 theme, mode and contrast combinations passes WCAG 2.2 AA in CI; axe and keyboard tests run in Chromium, Firefox and WebKit; a strict CSP with Trusted Types is tested in all three; the shared runtime has a 10.65 kB gzip budget.
 - **Indic scripts are first-class:** self-hosted Noto fonts for nine Indic scripts, with line height and letter spacing set from the `lang` attribute.
 
-Ships as 12 packages on [npm under `@und-ui`](https://www.npmjs.com/org/und-ui), from jsDelivr, through SwiftPM and JitPack, and as [GitHub releases](https://github.com/mayank-urnextdoor/und-ui/releases). It is an early 0.x release: APIs may still change, and there has been no manual screen reader pass yet.
+Ships as 12 packages on [npm under `@und-ui`](https://www.npmjs.com/org/und-ui), from jsDelivr, on [pub.dev](https://pub.dev/packages/und_ui) for Flutter, through SwiftPM and JitPack, and as [GitHub releases](https://github.com/mayank-urnextdoor/und-ui/releases). It is an early 0.x release: APIs may still change, and there has been no manual screen reader pass yet.
 
 ## Projects at a glance
 
@@ -124,12 +124,12 @@ An agent asks und-agentic-browser to type a password. It refuses until the user 
 
 ## Try one in a minute
 
-Put UND UI on any HTML page, no install or build step:
+Put UND UI on any HTML page, no install or build step. The autoloader loads only the `<und-*>` elements the page uses:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@und-ui/tokens@0.1.0/dist/css/tokens.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@und-ui/css@0.1.0/dist/und.css" />
-<script type="module" src="https://cdn.jsdelivr.net/npm/@und-ui/core@0.1.0/dist/all.js/+esm"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@und-ui/tokens@0.2.0/dist/css/base.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@und-ui/css@0.2.0/dist/undefined.css" />
+<script type="module" src="https://cdn.jsdelivr.net/npm/@und-ui/core@0.2.0/dist/cdn/autoloader.js"></script>
 
 <und-button variant="solid" tone="primary">Hello</und-button>
 ```
@@ -167,10 +167,3 @@ Day to day: the stack above, plus Lit web components and Jetpack Compose on the 
 ## Get in touch
 
 If you work on agent safety, MCP servers, design systems or Indian-language NLP, I'd like to compare notes or collaborate. Open an issue on any repo above, or message me on [LinkedIn](https://www.linkedin.com/in/mayank-urnextdoor) or [X](https://x.com/MayankQnAPe).
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayank-urnextdoor/mayank-urnextdoor/output/github-snake-dark.svg">
-    <img alt="A snake eating the mayank-urnextdoor contribution graph" src="https://raw.githubusercontent.com/mayank-urnextdoor/mayank-urnextdoor/output/github-snake.svg" width="100%">
-  </picture>
-</p>
